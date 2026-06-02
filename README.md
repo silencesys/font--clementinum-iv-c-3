@@ -1,5 +1,9 @@
 # Clementinum IV C 3
 
+<center>
+![Clementinum IV C 3 Font Preview](preview.png)
+</center>
+
 `Clementinum IV C 3` is a digital revival font meticulously crafted from a 15th-century medieval manuscript. Based on historical handwriting housed in the National Library of the Czech Republic (Národní Knihovna České Republiky), this typeface captures the authentic weight, rhythm, and character of late-medieval Bohemian script.
 
 ---
@@ -51,7 +55,7 @@ To get the most out of **Clementinum IV C 3**, ensure **OpenType Features** (Sta
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 * `ClementinumIVC3.glyphs` — The original source file (Glyphs app format) for font developers and modifiers.
 * `desktop/` — Contains `ClementinumIVC3.ttf` for standard operating system installation and graphic design software.
@@ -61,7 +65,7 @@ To get the most out of **Clementinum IV C 3**, ensure **OpenType Features** (Sta
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** License. 
 
